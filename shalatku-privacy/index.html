@@ -162,8 +162,8 @@
 <div class="container">
 
   <div class="update-bar">
-    <strong>Terakhir diperbarui:</strong> 1 Juni 2026 &nbsp;·&nbsp;
-    Berlaku untuk ShalatKu versi 1.0.0 ke atas
+    <strong>Terakhir diperbarui:</strong> 9 Desember 2026 &nbsp;·&nbsp;
+    Berlaku untuk ShalatKu versi 1.5.0 ke atas
   </div>
 
   <!-- 1. Pengantar -->
@@ -179,8 +179,10 @@
       Jika Anda tidak setuju, harap hentikan penggunaan aplikasi.
     </p>
     <div class="highlight">
-      ✅ ShalatKu <strong>tidak menjual data Anda</strong> kepada pihak ketiga manapun.
-      Data hanya digunakan untuk menjalankan fitur aplikasi.
+      ✅ ShalatKu <strong>tidak menjual data Anda</strong>. Koordinat lokasi Anda
+      <strong>hanya diproses di perangkat</strong> dan tidak dikirim ke server kami.
+      Sebagian data teknis dikirim ke Google (AdMob dan Firebase) untuk iklan dan
+      pelaporan error, seperti dijelaskan di bagian 2, 6, dan 7.
     </div>
   </section>
 
@@ -200,8 +202,8 @@
         <tbody>
           <tr>
             <td><strong>Lokasi</strong></td>
-            <td>Koordinat GPS (lintang & bujur)</td>
-            <td>Menghitung jadwal shalat 5 waktu dan arah kiblat yang akurat</td>
+            <td>Perkiraan lokasi (lintang & bujur) dari izin lokasi perkiraan. Diproses hanya di perangkat; tidak dikirim ke server kami dan tidak disimpan di cloud</td>
+            <td>Menghitung jadwal shalat 5 waktu dan arah kiblat</td>
           </tr>
           <tr>
             <td><strong>Akun Google</strong></td>
@@ -229,16 +231,27 @@
             <td>Pengiriman notifikasi push opsional dari developer</td>
           </tr>
           <tr>
-            <td><strong>Data Iklan</strong></td>
-            <td>Advertising ID (dikelola Google AdMob)</td>
-            <td>Menampilkan iklan yang relevan (lihat bagian Iklan)</td>
+            <td><strong>Data Iklan (otomatis oleh Google AdMob)</strong></td>
+            <td>Alamat IP (dapat dipakai untuk memperkirakan lokasi umum perangkat), interaksi dengan iklan dan aplikasi (peluncuran aplikasi, ketukan, tayangan video), informasi diagnostik, serta Advertising ID dan app set ID. Dikirim ke Google dan dienkripsi saat transit</td>
+            <td>Menampilkan iklan, analitik, dan pencegahan penipuan (lihat bagian 7)</td>
+          </tr>
+          <tr>
+            <td><strong>Laporan Error</strong></td>
+            <td>Log error/crash, informasi perangkat dan versi aplikasi, ID instalasi Firebase (Firebase Crashlytics)</td>
+            <td>Menemukan dan memperbaiki bug dan crash</td>
+          </tr>
+          <tr>
+            <td><strong>Font</strong></td>
+            <td>Font dimuat dari Google Fonts; alamat IP perangkat terlihat oleh Google saat font diunduh</td>
+            <td>Menampilkan tipografi aplikasi</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="highlight">
-      ℹ️ Pengguna tamu (tanpa login Google) hanya menyimpan data secara lokal di perangkat.
-      Tidak ada data yang dikirim ke server tanpa persetujuan pengguna.
+      ℹ️ Pengguna tamu (tanpa login Google) menyimpan data ibadah, pengingat, dan preferensi hanya di
+      perangkat. Meski begitu, SDK iklan (AdMob) dan pelaporan error (Crashlytics) tetap mengirim
+      data teknis seperti di atas, baik Anda login maupun tidak.
     </div>
   </section>
 
@@ -253,8 +266,8 @@
         </thead>
         <tbody>
           <tr>
-            <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code></td>
-            <td>Mendeteksi koordinat GPS untuk jadwal shalat dan arah kiblat</td>
+            <td><code>ACCESS_COARSE_LOCATION</code></td>
+            <td>Mendeteksi perkiraan lokasi untuk jadwal shalat dan arah kiblat (lokasi presisi tidak diperlukan dan tidak diminta mulai versi 1.5.0)</td>
           </tr>
           <tr>
             <td><code>POST_NOTIFICATIONS</code></td>
@@ -281,8 +294,20 @@
             <td>Sinkronisasi data ibadah ke cloud dan memuat iklan</td>
           </tr>
           <tr>
-            <td><code>USE_EXACT_ALARM</code></td>
+            <td><code>USE_EXACT_ALARM</code><br><code>SCHEDULE_EXACT_ALARM</code></td>
             <td>Notifikasi shalat yang tepat waktu (diperlukan Android 12+)</td>
+          </tr>
+          <tr>
+            <td><code>VIBRATE</code></td>
+            <td>Getaran pada notifikasi dan pengingat</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_NETWORK_STATE</code></td>
+            <td>Memeriksa apakah perangkat terhubung ke internet</td>
+          </tr>
+          <tr>
+            <td><code>com.google.android.gms.permission.AD_ID</code><br><code>ACCESS_ADSERVICES_AD_ID</code><br><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br><code>ACCESS_ADSERVICES_TOPICS</code></td>
+            <td>Diminta oleh SDK iklan Google AdMob untuk akses Advertising ID dan layanan iklan Android</td>
           </tr>
         </tbody>
       </table>
@@ -290,6 +315,8 @@
     <p style="margin-top:14px;">
       Anda dapat mencabut izin lokasi kapan saja melalui Pengaturan perangkat.
       Tanpa izin lokasi, Anda dapat memasukkan kota secara manual di Pengaturan aplikasi.
+      Catatan: versi 1.0.0 sampai 1.4.4 juga mendeklarasikan izin lokasi presisi
+      (<code>ACCESS_FINE_LOCATION</code>); koordinat di semua versi hanya diproses di perangkat.
     </p>
   </section>
 
@@ -385,7 +412,19 @@
           <tr>
             <td>Google AdMob</td>
             <td>Google LLC</td>
-            <td>Iklan banner, interstitial, reward, native</td>
+            <td>Iklan banner, interstitial, reward, rewarded interstitial, native; formulir persetujuan iklan (Google UMP) bagi pengguna EEA/UK</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Firebase Crashlytics</td>
+            <td>Google LLC</td>
+            <td>Laporan error dan crash untuk memperbaiki bug</td>
+            <td><a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Google Fonts</td>
+            <td>Google LLC</td>
+            <td>Memuat font aplikasi</td>
             <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
           </tr>
           <tr>
@@ -408,8 +447,10 @@
     </p>
     <ul>
       <li>AdMob dapat menggunakan <strong>Advertising ID</strong> perangkat Anda untuk menampilkan iklan yang relevan</li>
-      <li>Anda dapat menonaktifkan personalisasi iklan melalui <strong>Pengaturan Google → Iklan → Nonaktifkan Personalisasi Iklan</strong></li>
-      <li>Jenis iklan yang digunakan: Banner, Interstitial, Reward, Native, App Open</li>
+      <li>SDK AdMob secara otomatis mengumpulkan dan membagikan ke Google: alamat IP, interaksi dengan iklan dan aplikasi, informasi diagnostik, serta Advertising ID dan app set ID, untuk keperluan iklan, analitik, dan pencegahan penipuan. Data ini dienkripsi saat transit (TLS)</li>
+      <li>Anda dapat menonaktifkan personalisasi iklan melalui <strong>Pengaturan Google → Iklan → Nonaktifkan Personalisasi Iklan</strong>, atau mereset/menghapus Advertising ID di pengaturan Android</li>
+      <li>Pengguna di Wilayah Ekonomi Eropa dan Inggris akan melihat formulir persetujuan iklan (Google UMP) dan dapat mengubah pilihannya kapan saja</li>
+      <li>Jenis iklan yang digunakan: Banner, Interstitial, Reward, Rewarded Interstitial, Native</li>
       <li>ShalatKu tidak mengontrol konten iklan yang ditampilkan oleh AdMob</li>
     </ul>
     <div class="warning">
@@ -445,7 +486,7 @@
       <li><strong>Akses:</strong> Lihat data ibadah Anda langsung di dalam aplikasi (tab Statistik)</li>
       <li><strong>Koreksi:</strong> Edit atau hapus pengingat, reset statistik melalui Pengaturan → Reset Progres</li>
       <li><strong>Hapus data cloud:</strong> Logout dari akun di Pengaturan → data Firestore dapat diminta dihapus via email</li>
-      <li><strong>Tanpa login:</strong> Gunakan aplikasi sebagai tamu — tidak ada data yang dikirim ke cloud</li>
+      <li><strong>Tanpa login:</strong> Gunakan aplikasi sebagai tamu — data ibadah, pengingat, dan preferensi tidak dikirim ke cloud (SDK iklan dan pelaporan error tetap berjalan)</li>
       <li><strong>Cabut akses Google:</strong> Kunjungi <a href="https://myaccount.google.com/permissions" target="_blank">myaccount.google.com/permissions</a> dan cabut akses ShalatKu</li>
     </ul>
     <p>
