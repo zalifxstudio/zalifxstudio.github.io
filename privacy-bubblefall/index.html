@@ -178,270 +178,117 @@
   <h1>Privacy Policy</h1>
   <p style="color:#9090a8;font-size:15px;max-width:520px;margin:10px auto 0;">Kebijakan Privasi &amp; Privacy Policy</p>
   <div class="meta">
-    <span>📅 Berlaku / Effective: <strong style="color:#e0e0f0;">1 Juni 2025</strong></span>
+    <span>📅 Berlaku / Effective: <strong style="color:#e0e0f0;">13 Desember 2026</strong></span>
     <span>📱 App ID: <code style="font-size:12px;color:#b794f6;">com.zalifxstudio.bubblefall</code></span>
   </div>
 </header>
 
 <div class="container">
 
-  <div class="bubble-bar">
-    <span class="bubble-dot" style="color:#ff4f6d;background:#ff4f6d;"></span>
-    <span class="bubble-dot" style="color:#ffa552;background:#ffa552;"></span>
-    <span class="bubble-dot" style="color:#ffd34e;background:#ffd34e;"></span>
-    <span class="bubble-dot" style="color:#5ee0a8;background:#5ee0a8;"></span>
-    <span class="bubble-dot" style="color:#5aadff;background:#5aadff;"></span>
-    <span class="bubble-dot" style="color:#b794f6;background:#b794f6;"></span>
-  </div>
-
-  <!-- ══════════════════════════════════════════════
-       BAHASA INDONESIA
-  ══════════════════════════════════════════════ -->
-  <span class="lang-label lang-id">🇮🇩 Bahasa Indonesia</span>
+  <span class="lang-label lang-id">Bahasa Indonesia</span>
 
   <div class="section">
     <h2 class="section-title">Tentang Kebijakan Ini</h2>
-    <p>Kebijakan Privasi ini menjelaskan bagaimana <strong>Imam Alif Firmansyah (zalifxstudio)</strong> mengelola informasi ketika kamu menggunakan aplikasi game <strong>BubbleFall</strong> (selanjutnya disebut "Aplikasi") di Android.</p>
-    <p>Dengan menggunakan Aplikasi, kamu menyetujui praktik yang dijelaskan dalam kebijakan ini.</p>
+    <p>Kebijakan ini menjelaskan data yang diproses game <strong>BubbleFall</strong> (Android) buatan <strong>zalifxstudio</strong> (Imam Alif Firmansyah). Kamu bisa bermain sebagai <strong>Tamu</strong> atau masuk dengan <strong>akun Google</strong>.</p>
   </div>
 
   <div class="section">
-    <h2 class="section-title">Data yang Dikumpulkan</h2>
+    <h2 class="section-title">Data yang Diproses</h2>
     <table class="data-table">
-      <thead>
-        <tr>
-          <th>Jenis Data</th>
-          <th>Dikumpulkan oleh</th>
-          <th>Disimpan di</th>
-          <th>Dikirim ke Server?</th>
-        </tr>
-      </thead>
+      <thead><tr><th>Data</th><th>Kapan</th><th>Tujuan</th><th>Disimpan di</th></tr></thead>
       <tbody>
-        <tr>
-          <td>Advertising ID, info perangkat, IP, data penggunaan iklan</td>
-          <td>Google AdMob</td>
-          <td>Server Google</td>
-          <td><span class="tag tag-device">Ya, oleh Google</span></td>
-        </tr>
-        <tr>
-          <td>Saldo coin, riwayat transaksi coin</td>
-          <td>Aplikasi</td>
-          <td>Perangkatmu (localStorage)</td>
-          <td><span class="tag tag-no">Tidak</span></td>
-        </tr>
-        <tr>
-          <td>Progres game (skor terbaik, save state, level)</td>
-          <td>Aplikasi</td>
-          <td>Perangkatmu (localStorage)</td>
-          <td><span class="tag tag-no">Tidak</span></td>
-        </tr>
-        <tr>
-          <td>Preferensi (difficulty, speed, volume)</td>
-          <td>Aplikasi</td>
-          <td>Perangkatmu (localStorage)</td>
-          <td><span class="tag tag-no">Tidak</span></td>
-        </tr>
-        <tr>
-          <td>Nama, nomor rekening, email (fitur Tukar Coin)</td>
-          <td>—</td>
-          <td>—</td>
-          <td><span class="tag tag-no">Belum aktif</span></td>
-        </tr>
+        <tr><td>Nama, email, foto profil, ID pengguna Google</td><td>Jika masuk dengan Google</td><td>Akun dan sinkronisasi</td><td>Firebase Authentication</td></tr>
+        <tr><td>Saldo coin, statistik, misi dan bonus harian, token notifikasi</td><td>Jika masuk dengan Google</td><td>Menyimpan progres, mengirim notifikasi</td><td>Cloud Firestore</td></tr>
+        <tr><td><strong>Nama akun Google</strong>, skor terbaik, tingkat kesulitan</td><td>Jika masuk dengan Google</td><td>Leaderboard online (<strong>terlihat publik</strong>)</td><td>Cloud Firestore</td></tr>
+        <tr><td>Progres game, skor, pengaturan</td><td>Selalu</td><td>Menjalankan game</td><td>Perangkatmu</td></tr>
+        <tr><td>ID iklan, alamat IP, info perangkat, interaksi iklan</td><td>Selalu</td><td>Menampilkan dan mengukur iklan</td><td>Google AdMob</td></tr>
+        <tr><td>Kejadian penggunaan (mis. level, game over, iklan), info perangkat</td><td>Selalu</td><td>Analitik</td><td>Google Analytics for Firebase</td></tr>
+        <tr><td>Laporan crash, info perangkat, ID pengguna (atau ID tamu)</td><td>Saat terjadi error</td><td>Memperbaiki bug</td><td>Firebase Crashlytics</td></tr>
       </tbody>
     </table>
-    <div class="info-card green">
-      <p><strong>Catatan:</strong> Data yang disimpan di perangkatmu (localStorage) <strong>tidak pernah dikirimkan</strong> ke server kami atau pihak ketiga manapun. Data ini hanya digunakan untuk menyimpan progres dan preferensi game secara lokal.</p>
-    </div>
+    <p>Data dikirim lewat koneksi terenkripsi (HTTPS). Kami tidak menjual data pribadimu. Game ini tidak memiliki pembelian dalam aplikasi, dan coin tidak bernilai uang serta tidak bisa ditukar.</p>
+    <p>Game memeriksa apakah domain iklan diblokir (DNS/VPN). Hasil pemeriksaan tidak dikirim ke kami.</p>
   </div>
 
   <div class="section">
     <h2 class="section-title">Layanan Pihak Ketiga</h2>
-    <p>Aplikasi menggunakan layanan pihak ketiga berikut yang mungkin mengumpulkan data sesuai kebijakan privasi mereka sendiri:</p>
+    <p>Google AdMob, Firebase, dan Google Sign-In memproses data sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. Di EEA, Inggris, Swiss, dan negara bagian AS tertentu, kamu diberi pilihan persetujuan iklan, yang bisa diubah lewat menu Pengaturan di game. ID iklan bisa direset atau dihapus lewat pengaturan Android.</p>
+  </div>
 
-    <div class="third-party">
-      <div class="third-party-icon">📺</div>
-      <div class="third-party-info">
-        <h4>Google AdMob</h4>
-        <p>Digunakan untuk menampilkan iklan (banner, interstitial, rewarded). AdMob dapat mengumpulkan Advertising ID, informasi perangkat, dan data penggunaan untuk menayangkan iklan yang relevan.</p>
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google →</a>
-      </div>
-    </div>
-
-    <div class="info-card blue">
-      <p>Kamu dapat <strong>menonaktifkan personalisasi iklan</strong> melalui <em>Pengaturan &gt; Google &gt; Iklan &gt; Nonaktifkan Personalisasi Iklan</em> di perangkat Android-mu. Iklan tetap tampil, namun tidak berdasarkan riwayat aktivitasmu.</p>
-    </div>
+  <div class="section" id="hapus-akun">
+    <h2 class="section-title">Hapus Akun dan Data</h2>
+    <p><strong>Di dalam game:</strong> buka menu utama, ketuk profilmu, pilih <strong>Hapus akun</strong>, lalu konfirmasi dengan masuk Google sekali lagi.</p>
+    <p><strong>Tanpa game (mis. sudah dihapus):</strong> kirim email ke <a href="mailto:zalifxstudio@gmail.com?subject=BubbleFall%20account%20deletion">zalifxstudio@gmail.com</a> dari alamat Google yang dipakai, dengan subjek "BubbleFall account deletion". Permintaan diproses paling lambat 30 hari.</p>
+    <p>Yang dihapus: akun Firebase Authentication, data progres dan coin, token notifikasi, dan entri leaderboard. Laporan crash dan data analitik disimpan Google sesuai masa retensinya lalu terhapus otomatis.</p>
+    <p>Pemain Tamu tidak punya akun; hapus data lewat <em>Pengaturan &gt; Aplikasi &gt; BubbleFall &gt; Hapus Data</em>.</p>
   </div>
 
   <div class="section">
-    <h2 class="section-title">Fitur Tukar Coin</h2>
-    <p>Fitur Tukar Coin (penukaran coin dengan uang nyata) saat ini <strong>belum aktif</strong> dan dalam pengembangan. Ketika fitur ini aktif di masa mendatang, kebijakan ini akan diperbarui untuk mencakup cara data finansial (nama, nomor rekening, email PayPal) dikumpulkan, digunakan, dan dilindungi.</p>
+    <h2 class="section-title">Anak-Anak</h2>
+    <p>Game ini ditujukan untuk usia 13 tahun ke atas dan tidak diarahkan untuk anak-anak. Jika anak di bawah 13 tahun memberikan data pribadi, hubungi kami agar kami hapus.</p>
   </div>
 
   <div class="section">
-    <h2 class="section-title">Privasi Anak-Anak</h2>
-    <p>Aplikasi tidak secara sengaja mengumpulkan data pribadi dari pengguna di bawah usia 13 tahun. Jika kamu adalah orang tua atau wali dan mengetahui bahwa anakmu telah memberikan data pribadi, hubungi kami agar kami dapat mengambil tindakan yang diperlukan.</p>
-    <p>Orang tua/wali disarankan untuk mengaktifkan <strong>kontrol orang tua</strong> di perangkat Android dan mengatur preferensi iklan untuk anak melalui Google Family Link.</p>
-  </div>
-
-  <div class="section">
-    <h2 class="section-title">Keamanan Data</h2>
-    <ul>
-      <li>Semua data game tersimpan lokal di perangkatmu — tidak ada server yang menyimpan data pribadimu.</li>
-      <li>Tidak ada akun pengguna atau autentikasi yang diperlukan untuk memainkan Aplikasi.</li>
-      <li>Data iklan dikelola sepenuhnya oleh Google dengan standar keamanan mereka.</li>
-    </ul>
-  </div>
-
-  <div class="section">
-    <h2 class="section-title">Hakmu sebagai Pengguna</h2>
-    <ul>
-      <li><strong>Hapus data lokal:</strong> Hapus data Aplikasi melalui <em>Pengaturan &gt; Aplikasi &gt; BubbleFall &gt; Hapus Data</em>.</li>
-      <li><strong>Reset Advertising ID:</strong> Melalui <em>Pengaturan &gt; Google &gt; Iklan</em>.</li>
-      <li><strong>Hubungi kami</strong> jika ada pertanyaan terkait data pribadimu.</li>
-    </ul>
-  </div>
-
-  <div class="section">
-    <h2 class="section-title">Kontak</h2>
-    <div class="info-card purple">
-      <p><strong>Developer:</strong> Imam Alif Firmansyah</p>
-      <p><strong>GitHub:</strong> <a href="https://github.com/zalifxstudio" target="_blank" rel="noopener">github.com/zalifxstudio</a></p>
-      <p><strong>Website:</strong> <a href="https://zalifxstudio.github.io" target="_blank" rel="noopener">zalifxstudio.github.io</a></p>
-    </div>
-  </div>
-
-  <div class="section">
-    <h2 class="section-title">Perubahan Kebijakan</h2>
-    <p>Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu. Perubahan akan dipublikasikan di halaman ini dengan tanggal pembaruan terbaru. Penggunaan Aplikasi yang berkelanjutan setelah perubahan dianggap sebagai persetujuanmu terhadap kebijakan yang baru.</p>
+    <h2 class="section-title">Kontak dan Perubahan</h2>
+    <p>Pertanyaan atau permintaan akses/penghapusan data: <a href="mailto:zalifxstudio@gmail.com?subject=BubbleFall%20account%20deletion">zalifxstudio@gmail.com</a>.</p>
+    <p>Perubahan kebijakan dipublikasikan di halaman ini beserta tanggal berlakunya.</p>
   </div>
 
   <hr />
 
-  <!-- ══════════════════════════════════════════════
-       ENGLISH
-  ══════════════════════════════════════════════ -->
-  <span class="lang-label lang-en">🇬🇧 English</span>
+  <span class="lang-label lang-en">English</span>
 
   <div class="section">
     <h2 class="section-title">About This Policy</h2>
-    <p>This Privacy Policy describes how <strong>Imam Alif Firmansyah (zalifxstudio)</strong> handles information when you use the <strong>BubbleFall</strong> game application ("App") on Android.</p>
-    <p>By using the App, you agree to the practices described in this policy.</p>
+    <p>This policy explains what data the <strong>BubbleFall</strong> game (Android) by <strong>zalifxstudio</strong> (Imam Alif Firmansyah) processes. You can play as a <strong>Guest</strong> or sign in with a <strong>Google account</strong>.</p>
   </div>
 
   <div class="section">
-    <h2 class="section-title">Data We Collect</h2>
+    <h2 class="section-title">Data We Process</h2>
     <table class="data-table">
-      <thead>
-        <tr>
-          <th>Data Type</th>
-          <th>Collected By</th>
-          <th>Stored On</th>
-          <th>Sent to Server?</th>
-        </tr>
-      </thead>
+      <thead><tr><th>Data</th><th>When</th><th>Purpose</th><th>Stored in</th></tr></thead>
       <tbody>
-        <tr>
-          <td>Advertising ID, device info, IP address, ad usage data</td>
-          <td>Google AdMob</td>
-          <td>Google's servers</td>
-          <td><span class="tag tag-device">Yes, by Google</span></td>
-        </tr>
-        <tr>
-          <td>Coin balance, coin transaction log</td>
-          <td>App</td>
-          <td>Your device (localStorage)</td>
-          <td><span class="tag tag-no">No</span></td>
-        </tr>
-        <tr>
-          <td>Game progress (best score, save state, level)</td>
-          <td>App</td>
-          <td>Your device (localStorage)</td>
-          <td><span class="tag tag-no">No</span></td>
-        </tr>
-        <tr>
-          <td>Preferences (difficulty, speed, volume)</td>
-          <td>App</td>
-          <td>Your device (localStorage)</td>
-          <td><span class="tag tag-no">No</span></td>
-        </tr>
-        <tr>
-          <td>Name, bank account, email (Coin Exchange feature)</td>
-          <td>—</td>
-          <td>—</td>
-          <td><span class="tag tag-no">Not yet active</span></td>
-        </tr>
+        <tr><td>Name, email, profile photo, Google user ID</td><td>If you sign in with Google</td><td>Account and sync</td><td>Firebase Authentication</td></tr>
+        <tr><td>Coin balance, statistics, daily missions and bonus, notification token</td><td>If you sign in with Google</td><td>Saving progress, sending notifications</td><td>Cloud Firestore</td></tr>
+        <tr><td><strong>Google account name</strong>, best score, difficulty</td><td>If you sign in with Google</td><td>Online leaderboard (<strong>publicly visible</strong>)</td><td>Cloud Firestore</td></tr>
+        <tr><td>Game progress, scores, settings</td><td>Always</td><td>Running the game</td><td>Your device</td></tr>
+        <tr><td>Advertising ID, IP address, device info, ad interactions</td><td>Always</td><td>Showing and measuring ads</td><td>Google AdMob</td></tr>
+        <tr><td>Usage events (e.g. level, game over, ads), device info</td><td>Always</td><td>Analytics</td><td>Google Analytics for Firebase</td></tr>
+        <tr><td>Crash reports, device info, user ID (or guest ID)</td><td>When an error occurs</td><td>Fixing bugs</td><td>Firebase Crashlytics</td></tr>
       </tbody>
     </table>
-    <div class="info-card green">
-      <p><strong>Note:</strong> Data stored on your device (localStorage) is <strong>never transmitted</strong> to our servers or any third party. It is only used to save your local game progress and preferences.</p>
-    </div>
+    <p>Data is sent over encrypted connections (HTTPS). We do not sell your personal data. The game has no in-app purchases, and coins have no monetary value and cannot be exchanged.</p>
+    <p>The game checks whether ad domains are blocked (DNS/VPN). The result of this check is not sent to us.</p>
   </div>
 
   <div class="section">
     <h2 class="section-title">Third-Party Services</h2>
-    <p>The App uses the following third-party services which may collect data under their own privacy policies:</p>
+    <p>Google AdMob, Firebase and Google Sign-In process data under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. In the EEA, the UK, Switzerland and certain US states you are offered ad consent choices, which you can change in the game settings. You can reset or delete your advertising ID in Android settings.</p>
+  </div>
 
-    <div class="third-party">
-      <div class="third-party-icon">📺</div>
-      <div class="third-party-info">
-        <h4>Google AdMob</h4>
-        <p>Used to display ads (banner, interstitial, rewarded). AdMob may collect your Advertising ID, device information, and usage data to serve relevant ads.</p>
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy →</a>
-      </div>
-    </div>
-
-    <div class="info-card blue">
-      <p>You can <strong>opt out of ad personalization</strong> via <em>Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization</em> on your Android device. Ads will still appear but won't be based on your activity history.</p>
-    </div>
+  <div class="section" id="delete-account">
+    <h2 class="section-title">Delete Your Account and Data</h2>
+    <p><strong>In the game:</strong> open the main menu, tap your profile, choose <strong>Delete account</strong>, then confirm by signing in with Google once more.</p>
+    <p><strong>Without the game (e.g. uninstalled):</strong> email <a href="mailto:zalifxstudio@gmail.com?subject=BubbleFall%20account%20deletion">zalifxstudio@gmail.com</a> from the Google address you used, with the subject "BubbleFall account deletion". Requests are completed within 30 days.</p>
+    <p>What is deleted: your Firebase Authentication account, progress and coin data, notification token and leaderboard entry. Crash reports and analytics data are kept by Google for its retention period and then deleted automatically.</p>
+    <p>Guest players have no account; clear the data in <em>Settings &gt; Apps &gt; BubbleFall &gt; Clear Data</em>.</p>
   </div>
 
   <div class="section">
-    <h2 class="section-title">Coin Exchange Feature</h2>
-    <p>The Coin Exchange feature (converting in-game coins to real money) is currently <strong>not yet active</strong> and under development. When this feature becomes available, this policy will be updated to explain how financial data (name, bank account, PayPal email) is collected, used, and protected.</p>
+    <h2 class="section-title">Children</h2>
+    <p>The game is intended for ages 13 and up and is not directed at children. If a child under 13 has provided personal data, contact us and we will delete it.</p>
   </div>
 
   <div class="section">
-    <h2 class="section-title">Children's Privacy</h2>
-    <p>The App does not knowingly collect personal data from users under the age of 13. If you are a parent or guardian and believe your child has provided personal data, please contact us so we can take appropriate action.</p>
-    <p>Parents and guardians are encouraged to enable <strong>parental controls</strong> on Android devices and manage ad preferences for children via Google Family Link.</p>
-  </div>
-
-  <div class="section">
-    <h2 class="section-title">Data Security</h2>
-    <ul>
-      <li>All game data is stored locally on your device — no server stores your personal data.</li>
-      <li>No user accounts or authentication are required to play the App.</li>
-      <li>Ad data is managed entirely by Google under their security standards.</li>
-    </ul>
-  </div>
-
-  <div class="section">
-    <h2 class="section-title">Your Rights</h2>
-    <ul>
-      <li><strong>Delete local data:</strong> Via <em>Settings &gt; Apps &gt; BubbleFall &gt; Clear Data</em> on your device.</li>
-      <li><strong>Reset Advertising ID:</strong> Via <em>Settings &gt; Google &gt; Ads</em>.</li>
-      <li><strong>Contact us</strong> with any questions about your personal data.</li>
-    </ul>
-  </div>
-
-  <div class="section">
-    <h2 class="section-title">Contact</h2>
-    <div class="info-card purple">
-      <p><strong>Developer:</strong> Imam Alif Firmansyah</p>
-      <p><strong>GitHub:</strong> <a href="https://github.com/zalifxstudio" target="_blank" rel="noopener">github.com/zalifxstudio</a></p>
-      <p><strong>Website:</strong> <a href="https://zalifxstudio.github.io" target="_blank" rel="noopener">zalifxstudio.github.io</a></p>
-    </div>
-  </div>
-
-  <div class="section">
-    <h2 class="section-title">Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date. Continued use of the App after changes constitutes your acceptance of the revised policy.</p>
+    <h2 class="section-title">Contact and Changes</h2>
+    <p>Questions, or requests to access or delete your data: <a href="mailto:zalifxstudio@gmail.com?subject=BubbleFall%20account%20deletion">zalifxstudio@gmail.com</a>.</p>
+    <p>Changes to this policy are published on this page with a new effective date.</p>
   </div>
 
 </div>
 
 <footer>
-  <p>© 2025 Imam Alif Firmansyah · <a href="https://zalifxstudio.github.io" target="_blank" rel="noopener">zalifxstudio</a></p>
+  <p>© 2026 Imam Alif Firmansyah · <a href="https://zalifxstudio.github.io">zalifxstudio</a></p>
   <p style="margin-top:6px;">Privacy Policy — BubbleFall · <code style="font-size:11px;">com.zalifxstudio.bubblefall</code></p>
 </footer>
 
